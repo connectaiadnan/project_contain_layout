@@ -1,0 +1,38 @@
+/* common start */
+/* common end */
+
+/* header start here */
+.contain{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: cyan;
+}
+/* h1{} */
+.layout{
+  overflow: hidden;
+}
+.item{
+  float: left;
+  box-sizing: border-box;
+  width: 25%;
+  height: 100px;
+  font-size: 50px;
+  color: skyblue;
+  /* background-color: red; */
+  border: 5px solid teal;
+}
+/* header end here */
+
+/* banner start here */
+/* banner end here */
+
+/* success start here */
+/* success end here */
+
+/* feature starts here */
+/* feature end here */
+
+/* footer starts here */
+/* footer end here */
